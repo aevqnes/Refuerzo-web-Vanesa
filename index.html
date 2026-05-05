@@ -1,11 +1,274 @@
 <!DOCTYPE html>
-<html lang="en">
+<!-- DOCTYPE: le dice al navegador que esto es HTML5 -->
+
+<html lang="es">
+<!-- lang="es" indica que el idioma es español -->
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <!-- HEAD: información para el navegador, no visible en pantalla -->
+
+  <meta charset="UTF-8">
+  <!-- charset: permite mostrar tildes y ñ correctamente -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- viewport: hace que la página se vea bien en celulares -->
+
+  <title>Módulo 3.2 - Mantenimiento de Sistemas</title>
+  <!-- title: texto que aparece en la pestaña del navegador -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- link: conecta este HTML con el archivo style.css -->
+
 </head>
+
 <body>
-    <!-- version final -->
+
+  <!-- ══════════════════════════════════════════
+       HEADER: gran bloque visual superior
+       Contiene título, badge y datos del módulo
+       ══════════════════════════════════════════ -->
+  <header>
+
+    <!-- badge: etiqueta pequeña decorativa encima del título -->
+    <div class="header-badge">BTVDS 3.2 · Tercer Año</div>
+
+    <h1>Mantenimiento y Aseguramiento de la Operación del Sistema Informático</h1>
+
+    <p class="subtitulo">Bachillerato Técnico Vocacional en Desarrollo de Software</p>
+
+    <!-- chips con datos rápidos del módulo -->
+    <div class="header-datos">
+      <span>🧑‍🏫 Docente: Raquel Esperanza Medrano</span>
+      <span>⏱️ 120 Horas</span>
+      <span>🏫 Sección Única</span>
+    </div>
+
+  </header>
+
+  <!-- ══════════════════════════════════════════
+       NAV: menú de navegación
+       position:sticky en CSS lo mantiene fijo al scrollear
+       href="#id" lleva al usuario a cada sección
+       ══════════════════════════════════════════ -->
+  <nav>
+    <a href="#inicio">🏠 Inicio</a>
+    <a href="#objetivo">🎯 Objetivo</a>
+    <a href="#competencia">💡 Competencia</a>
+    <a href="#temas">📚 Temas</a>
+    <a href="#situacion">⚠️ Situación</a>
+    <a href="#info">📋 Datos</a>
+  </nav>
+
+  <!-- MAIN: contenedor principal de todas las secciones -->
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN: INICIO
+         id="inicio" es el destino del enlace del menú
+         ══════════════════════════════════════════ -->
+    <section id="inicio">
+      <div class="section-header">
+        <!-- section-icon: cuadro con ícono definido en style.css -->
+        <div class="section-icon">🖥️</div>
+        <h2>¿De qué trata este módulo?</h2>
+      </div>
+
+      <p>Este módulo pertenece al área de <strong>Desarrollo de Software</strong> y se enfoca en enseñar cómo mantener los sistemas informáticos funcionando correctamente, de manera segura y sin interrupciones.</p>
+      <p>Aprenderemos a crear <strong>planes operativos y contingenciales</strong>, aplicar normas internacionales como <strong>ISO</strong> e <strong>ITIL v3</strong>, y garantizar que los sistemas de una organización operen de forma sostenible.</p>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN: OBJETIVO
+         ══════════════════════════════════════════ -->
+    <section id="objetivo">
+      <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <h2>Objetivo del Módulo</h2>
+      </div>
+
+      <p>Desarrollar las competencias que permitan <strong>definir planes operativos y contingenciales</strong>, utilizando normas ISO, estándares internacionales y buenas prácticas como las que implementa <strong>ITIL v3</strong>, para mantener la operación y sostenibilidad de un sistema computacional.</p>
+
+      <!-- ul: lista desordenada - los estilos se aplican desde style.css -->
+      <ul>
+        <li>Conocer y aplicar normas ISO relacionadas con sistemas informáticos.</li>
+        <li>Comprender el marco de trabajo ITIL v3 y sus procesos.</li>
+        <li>Diseñar planes de mantenimiento preventivo y correctivo.</li>
+        <li>Elaborar planes de contingencia ante fallos del sistema.</li>
+        <li>Garantizar la continuidad operativa de la infraestructura tecnológica.</li>
+      </ul>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN: COMPETENCIA
+         ══════════════════════════════════════════ -->
+    <section id="competencia">
+      <div class="section-header">
+        <div class="section-icon">💡</div>
+        <h2>Competencia a Desarrollar</h2>
+      </div>
+
+      <p><strong>Gestionar y asegurar la operación del sistema.</strong></p>
+      <p>Al finalizar el módulo, el estudiante será capaz de identificar, planificar y ejecutar las acciones necesarias para que un sistema informático opere correctamente dentro de una organización, aplicando normas y buenas prácticas reconocidas a nivel internacional.</p>
+
+      <!-- table: tabla con encabezados th y celdas td -->
+      <table>
+        <tr>
+          <th>Área</th>
+          <th>Descripción</th>
+        </tr>
+        <tr>
+          <td>Mantenimiento preventivo</td>
+          <td>Acciones planificadas para evitar fallos antes de que ocurran.</td>
+        </tr>
+        <tr>
+          <td>Mantenimiento correctivo</td>
+          <td>Solución a problemas que ya han ocurrido en el sistema.</td>
+        </tr>
+        <tr>
+          <td>Planes de contingencia</td>
+          <td>Protocolos de respuesta ante caídas o emergencias del sistema.</td>
+        </tr>
+        <tr>
+          <td>Normas ISO / ITIL v3</td>
+          <td>Marcos de referencia internacionales para gestión de TI.</td>
+        </tr>
+      </table>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN: TEMAS
+         Usa tarjetas definidas con clase CSS .tarjeta
+         ══════════════════════════════════════════ -->
+    <section id="temas">
+      <div class="section-header">
+        <div class="section-icon">📚</div>
+        <h2>Temas del Módulo</h2>
+      </div>
+
+      <p>Principales contenidos que se desarrollarán durante las 120 horas:</p>
+
+      <!-- div.tarjetas: activa la cuadrícula grid definida en style.css -->
+      <div class="tarjetas">
+
+        <div class="tarjeta">
+          <h3>📜 Normas ISO</h3>
+          <p>Estándares internacionales para la gestión de calidad y seguridad en sistemas de información (ISO 9001, ISO 27001).</p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>⚙️ ITIL v3</h3>
+          <p>Buenas prácticas para la gestión de servicios de TI: estrategia, diseño, transición, operación y mejora continua.</p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>🛠️ Mantenimiento de Sistemas</h3>
+          <p>Técnicas preventivas y correctivas para mantener el hardware y software en condiciones óptimas.</p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>📋 Planes Operativos</h3>
+          <p>Documentación y planificación de las actividades de TI para sostener la operación del sistema.</p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>🚨 Planes de Contingencia</h3>
+          <p>Procedimientos de respuesta ante fallos, desastres o interrupciones del servicio informático.</p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>🔒 Seguridad Operacional</h3>
+          <p>Medidas para proteger la integridad, disponibilidad y confidencialidad de los sistemas y datos.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN: SITUACIÓN
+         Usa clase "alerta" para cambiar el color del borde
+         esa clase está definida en style.css
+         ══════════════════════════════════════════ -->
+    <section id="situacion" class="alerta">
+      <div class="section-header">
+        <div class="section-icon">⚠️</div>
+        <h2>Situación Problemática</h2>
+      </div>
+
+      <p>Las <strong>caídas constantes en los sistemas informáticos</strong> no se tienen mitigadas debido a que no se cuenta con un área que se encargue del mantenimiento y aseguramiento de la operación.</p>
+      <p>Esto genera los siguientes problemas:</p>
+
+      <ul>
+        <li><strong>Atrasos en la cadena productiva</strong> por tiempo de inactividad del sistema.</li>
+        <li><strong>Erogación de recursos innecesaria</strong> al no tener mantenimiento planificado.</li>
+        <li><strong>Mala imagen de la entidad</strong> ante clientes y usuarios del sistema.</li>
+      </ul>
+
+      <p style="margin-top:14px;">Este módulo nos da las herramientas para <strong>evitar o reducir</strong> estos problemas aplicando buenas prácticas de mantenimiento y gestión de TI.</p>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN: INFORMACIÓN GENERAL
+         Tabla resumen con todos los datos del módulo
+         ══════════════════════════════════════════ -->
+    <section id="info">
+      <div class="section-header">
+        <div class="section-icon">📋</div>
+        <h2>Información General del Módulo</h2>
+      </div>
+
+      <table>
+        <tr>
+          <th>Dato</th>
+          <th>Detalle</th>
+        </tr>
+        <tr>
+          <td>Nombre del módulo</td>
+          <td>Mantenimiento y aseguramiento de la operación del sistema informático</td>
+        </tr>
+        <tr>
+          <td>Código</td>
+          <td>BTVDS 3.2</td>
+        </tr>
+        <tr>
+          <td>Especialidad</td>
+          <td>Bachillerato Técnico Vocacional en Desarrollo de Software</td>
+        </tr>
+        <tr>
+          <td>Grado</td>
+          <td>Tercer Año</td>
+        </tr>
+        <tr>
+          <td>Duración</td>
+          <td>120 horas</td>
+        </tr>
+        <tr>
+          <td>Sección</td>
+          <td>Única</td>
+        </tr>
+        <tr>
+          <td>Docente</td>
+          <td>Raquel Esperanza Medrano</td>
+        </tr>
+        <tr>
+          <td>Competencia</td>
+          <td>Gestionar y asegurar la operación del sistema</td>
+        </tr>
+      </table>
+    </section>
+
+  </main>
+  <!-- Fin del main -->
+
+  <!-- FOOTER: pie de página con información de cierre -->
+  <footer>
+    <p><strong>Módulo BTVDS 3.2</strong> · Mantenimiento y Aseguramiento de la Operación del Sistema Informático</p>
+    <p>Bachillerato Técnico Vocacional en Desarrollo de Software · Tercer Año · 2026</p>
+  </footer>
+
 </body>
 </html>
